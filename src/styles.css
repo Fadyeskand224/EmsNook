@@ -77,7 +77,8 @@ h1, h2, h3, h4, p { margin: 0; }
 .menu p { padding: 8px 10px 10px; font-weight: 700; border-bottom: 1px solid var(--line); margin-bottom: 6px; }
 .menu small { display: block; color: var(--muted); font-weight: 400; margin-top: 2px; overflow: hidden; text-overflow: ellipsis; }
 .menu button { display: block; width: 100%; text-align: left; background: none; border: 0; padding: 9px 10px; border-radius: 8px; }
-.menu button:hover { background: rgba(255, 255, 255, 0.07); }
+.menu button:hover, .menu a:hover { background: rgba(255, 255, 255, 0.07); }
+.menu a { display: block; width: 100%; text-align: left; padding: 9px 10px; border-radius: 8px; color: inherit; text-decoration: none; }
 main { max-width: 1180px; margin: 0 auto; padding: 0 20px 80px; }
 .section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin: 30px 0 18px; }
 .section-head h1 { font-family: var(--serif); font-size: 36px; line-height: 1.1; }
@@ -715,6 +716,7 @@ html:has(.app.immersive), html:has(.app.immersive) body { overflow: hidden; over
 .rd-grid button b { margin-left: 4px; font-size: 0.75rem; opacity: 0.7; }
 .rd-foot { display: grid; gap: 2px; margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--line); }
 .rd-foot span { font-size: 0.8rem; opacity: 0.6; padding: 4px 2px; }
+.rd-foot a { display: flex; align-items: center; min-height: 40px; padding: 6px 2px; color: var(--muted); font-size: 0.9rem; text-decoration: none; }
 .rd-foot button { text-align: left; min-height: 40px; padding: 6px 2px; background: none; border: 0; color: var(--muted); font-size: 0.9rem; }
 @media (orientation: landscape) and (max-height: 520px) {
   .app.immersive .r-hint { top: calc(var(--safe-t) + 46px); }

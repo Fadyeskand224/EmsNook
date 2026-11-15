@@ -18,6 +18,7 @@ import BookViewer from './components/BookViewer';
 import Customize from './components/Customize';
 import { crossed, percentOf } from './lib/progress';
 import { PLANT_CREDITS } from './lib/plantCredits';
+import { TOWN_URL, MEALS_URL } from './lib/town';
 
 export default function App() {
   const [user, setUser] = useState(undefined); // undefined = still checking
@@ -205,6 +206,8 @@ export default function App() {
       </div>
       <div className="rd-foot">
         <span>{user.name}</span>
+        <a href={TOWN_URL} rel="noopener">🚗 Back to Ems Town</a>
+        <a href={MEALS_URL} rel="noopener">🥗 Open EmsMeals</a>
         <button onClick={() => downloadMyData().catch((e) => say(e.message))}>Download my data</button>
         <button onClick={() => { closeDrawer(); setCredits(true); }}>Photo credits</button>
         <button onClick={leave}>Log out</button>
@@ -242,6 +245,8 @@ export default function App() {
             {menu && (
               <div className="menu" role="menu">
                 <p>{user.name}<small>{user.email}</small></p>
+                <a role="menuitem" href={TOWN_URL} rel="noopener">🚗 Back to Ems Town</a>
+                <a role="menuitem" href={MEALS_URL} rel="noopener">🥗 Open EmsMeals</a>
                 <button role="menuitem" onClick={() => downloadMyData().catch((e) => say(e.message))}>Download my data</button>
                 <button role="menuitem" onClick={() => { setCredits(true); setMenu(false); }}>Photo credits</button>
                 <button role="menuitem" onClick={leave}>Log out</button>
