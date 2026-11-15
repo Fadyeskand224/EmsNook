@@ -800,3 +800,21 @@ html:has(.app.immersive), html:has(.app.immersive) body { overflow: hidden; over
 .login-ems { text-align: center; font-size: 14px; color: var(--muted); margin-top: 6px; }
 .login-ems a { color: inherit; }
 .login-ems a:hover { color: var(--text); }
+
+/* Links to Ems Town and the sibling app (login, account menu, pull-out menu) */
+.ems-links { display: grid; gap: 10px; margin-top: 14px; }
+.ems-link { display: flex; align-items: center; gap: 12px; min-height: 58px; padding: 10px 14px; border-radius: 16px; text-decoration: none; color: var(--text); background: rgba(243, 230, 208, 0.06); border: 1px solid var(--line); transition: transform 0.15s, background 0.15s, border-color 0.15s; }
+.ems-link:hover { background: rgba(243, 230, 208, 0.12); border-color: rgba(243, 230, 208, 0.32); }
+.ems-link:active { transform: scale(0.98); }
+.ems-link-main { background: linear-gradient(135deg, #3fa56a, #1f7a48); border-color: transparent; color: #fff; box-shadow: 0 8px 22px rgba(31, 122, 72, 0.35); }
+.ems-link-main:hover { background: linear-gradient(135deg, #48b575, #238653); border-color: transparent; }
+.ems-ico { font-size: 24px; line-height: 1; flex: none; width: 36px; height: 36px; display: grid; place-items: center; border-radius: 11px; background: rgba(243, 230, 208, 0.1); }
+.ems-link-main .ems-ico { background: rgba(255, 255, 255, 0.22); }
+.ems-txt { flex: 1; display: grid; gap: 1px; min-width: 0; text-align: left; }
+.ems-txt b { font-size: 15px; font-weight: 700; }
+.ems-txt small { font-size: 12.5px; opacity: 0.72; font-weight: 400; }
+.ems-go { font-size: 24px; opacity: 0.6; }
+.menu .ems-links, .rd-foot .ems-links { margin: 6px 0 8px; gap: 8px; }
+.menu .ems-link, .rd-foot .ems-link { min-height: 52px; padding: 8px 12px; }
+.menu a.ems-link:hover { background: rgba(243, 230, 208, 0.12); }
+.menu .ems-link-main:hover { background: linear-gradient(135deg, #48b575, #238653); }

@@ -114,9 +114,10 @@ export default function Login({ onAuthed }) {
           {busy ? 'One moment…' : { login: 'Step inside', signup: 'Create my nook', forgot: 'Send me a reset link', reset: 'Save new password' }[mode]}
         </button>
         {(mode === 'forgot' || mode === 'reset') && <button type="button" className="link-btn forgot-link" onClick={() => { setMode('login'); setError(''); setNotice(''); }}>Back to log in</button>}
-        <p className="login-ems">
-          <a href={TOWN_URL} rel="noopener">🚗 Ems Town</a> · <a href={MEALS_URL} rel="noopener">🥗 EmsMeals</a>
-        </p>
+        <div className="ems-links">
+          <a className="ems-link ems-link-main" href={TOWN_URL} rel="noopener"><span className="ems-ico" aria-hidden="true">🚗</span><span className="ems-txt"><b>Back to Ems Town</b><small>Drive back to the map</small></span><span className="ems-go" aria-hidden="true">›</span></a>
+          <a className="ems-link" href={MEALS_URL} rel="noopener"><span className="ems-ico" aria-hidden="true">🥗</span><span className="ems-txt"><b>EmsMeals</b><small>Plan your week of meals</small></span><span className="ems-go" aria-hidden="true">›</span></a>
+        </div>
       </form>
     </div>
   );

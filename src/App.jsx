@@ -206,8 +206,10 @@ export default function App() {
       </div>
       <div className="rd-foot">
         <span>{user.name}</span>
-        <a href={TOWN_URL} rel="noopener">🚗 Back to Ems Town</a>
-        <a href={MEALS_URL} rel="noopener">🥗 Open EmsMeals</a>
+        <div className="ems-links">
+          <a className="ems-link ems-link-main" href={TOWN_URL} rel="noopener"><span className="ems-ico" aria-hidden="true">🚗</span><span className="ems-txt"><b>Back to Ems Town</b><small>Drive back to the map</small></span><span className="ems-go" aria-hidden="true">›</span></a>
+          <a className="ems-link" href={MEALS_URL} rel="noopener"><span className="ems-ico" aria-hidden="true">🥗</span><span className="ems-txt"><b>EmsMeals</b><small>Plan your week of meals</small></span><span className="ems-go" aria-hidden="true">›</span></a>
+        </div>
         <button onClick={() => downloadMyData().catch((e) => say(e.message))}>Download my data</button>
         <button onClick={() => { closeDrawer(); setCredits(true); }}>Photo credits</button>
         <button onClick={leave}>Log out</button>
@@ -245,8 +247,10 @@ export default function App() {
             {menu && (
               <div className="menu" role="menu">
                 <p>{user.name}<small>{user.email}</small></p>
-                <a role="menuitem" href={TOWN_URL} rel="noopener">🚗 Back to Ems Town</a>
-                <a role="menuitem" href={MEALS_URL} rel="noopener">🥗 Open EmsMeals</a>
+                <div className="ems-links">
+                  <a className="ems-link ems-link-main" href={TOWN_URL} rel="noopener"><span className="ems-ico" aria-hidden="true">🚗</span><span className="ems-txt"><b>Back to Ems Town</b><small>Drive back to the map</small></span><span className="ems-go" aria-hidden="true">›</span></a>
+                  <a className="ems-link" href={MEALS_URL} rel="noopener"><span className="ems-ico" aria-hidden="true">🥗</span><span className="ems-txt"><b>EmsMeals</b><small>Plan your week of meals</small></span><span className="ems-go" aria-hidden="true">›</span></a>
+                </div>
                 <button role="menuitem" onClick={() => downloadMyData().catch((e) => say(e.message))}>Download my data</button>
                 <button role="menuitem" onClick={() => { setCredits(true); setMenu(false); }}>Photo credits</button>
                 <button role="menuitem" onClick={leave}>Log out</button>
