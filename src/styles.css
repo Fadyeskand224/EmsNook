@@ -797,3 +797,6 @@ html:has(.app.immersive), html:has(.app.immersive) body { overflow: hidden; over
 .mb-pct { flex: none; font-style: normal; font-size: 0.78rem; font-weight: 700; color: var(--amber-hi); }
 .mb-empty { margin: 4px 2px 8px; color: var(--muted); font-size: 0.9rem; }
 .r-drawer .mybooks h4 { margin-top: 14px; }
+.login-ems { text-align: center; font-size: 14px; color: var(--muted); margin-top: 6px; }
+.login-ems a { color: inherit; }
+.login-ems a:hover { color: var(--text); }

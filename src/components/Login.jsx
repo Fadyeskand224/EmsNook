@@ -4,6 +4,7 @@ import { SpineFace } from './Book';
 import { Candles, Decor } from './Plants';
 import { spineDesign } from '../lib/spine';
 import { woodVars } from '../lib/themes';
+import { TOWN_URL, MEALS_URL } from '../lib/town';
 
 const SAMPLE = ['Pride and Prejudice', 'Dune', 'The Hobbit', 'Beloved', 'Jane Eyre', 'Circe', 'Middlemarch', 'Rebecca', 'The Secret History', 'Emma', 'Persuasion', 'Kindred', 'Piranesi', 'Wolf Hall']
   .map((title, i) => ({ workKey: `OL${i + 7}W`, title, authors: [''], pages: 180 + ((i * 97) % 380) }));
@@ -113,6 +114,9 @@ export default function Login({ onAuthed }) {
           {busy ? 'One moment…' : { login: 'Step inside', signup: 'Create my nook', forgot: 'Send me a reset link', reset: 'Save new password' }[mode]}
         </button>
         {(mode === 'forgot' || mode === 'reset') && <button type="button" className="link-btn forgot-link" onClick={() => { setMode('login'); setError(''); setNotice(''); }}>Back to log in</button>}
+        <p className="login-ems">
+          <a href={TOWN_URL} rel="noopener">🚗 Ems Town</a> · <a href={MEALS_URL} rel="noopener">🥗 EmsMeals</a>
+        </p>
       </form>
     </div>
   );
